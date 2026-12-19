@@ -12,24 +12,11 @@
 
 ## Overview
 
-Why might a participant in federated learning receive no payment even when their model update earns a positive score? A ledger that records only the final amount leaves the participant unable to tell whether rounding, an eligibility rule or a payment error explains the result.
-
-PQS-Bchain-FFL links each payment to a signed record of the training run, contribution scores and payment terms. Three parties authenticate the record with ML-DSA-65 signatures. Before releasing funds, the contract checks that each client’s median reported score matches the approved record. Participants can then trace how the contract converted their scores into whole credits.
-
-The study examines two questions separately. Did the scoring procedure reward useful updates? Did the blockchain distribute credits according to the approved scores? A participant can verify the payment calculation and still have grounds to dispute the score.
+This study examines how participants in federated learning can verify the rewards they receive for their contributions.
 
 ## Data and Code
 
-The manuscript PDF and supplementary archives are private. Reviewers may request access through the corresponding author or the journal’s editorial office. Please include **PQS-Bchain-FFL** in the request.
-
-| Research material | What reviewers can check |
-| --- | --- |
-| Training report, archived results and analysis scripts | Comparisons across MNIST, CIFAR-10 and IMDB |
-| Go implementation and recorded receipts | How approved scores translate into individual payments |
-| Network tests and measurement logs | Agreement across ten local nodes and the time required to commit payments |
-| Lean 4 specifications and proofs | Assumptions behind the voting thresholds and payment arithmetic |
-
-The replay uses archived contribution scores. Repeating the original training requires the simulator and its inputs.
+The manuscript and supplementary materials are private. Reviewers may request access through the corresponding author or the journal’s editorial office.
 
 ## Author Profiles
 
